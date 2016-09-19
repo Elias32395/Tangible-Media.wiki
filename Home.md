@@ -15,7 +15,7 @@ what- A motion controlling device that can connect to an object that is compatib
 How- This would work maybe through bluetooth or wifi. so that it can connect to each other. 
 
 -------------------------------------------------
-* * Input                        _**Output**_
+Input                        _**Output**_
 * Signal transmission
 * _**Connects bracelet to device**_
 * Gestural Movement
