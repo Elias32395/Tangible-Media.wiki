@@ -24,3 +24,5 @@ Input                        _**Output**_
 * _**Powers the object**_
 * Led
 * _**Adds a sense of understanding with what the device is doing.**_
+* Buttons
+* _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)
