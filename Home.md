@@ -16,8 +16,8 @@ How- This would work maybe through bluetooth or wifi. so that it can connect to 
 
 -------------------------------------------------
 
-Input                        Output
-Signal transmission - Connects bracelet to device
-Gestural Movement - Controls the object
-Power - Powers the object
-Led's - Adds a sense of understanding with what the device is doing.
+Input                        _**Output**_
+Signal transmission - _**Connects bracelet to device**_
+Gestural Movement - **_Controls the object_**
+Power - _**Powers the object**_
+Led's - _**Adds a sense of understanding with what the device is doing.**_
