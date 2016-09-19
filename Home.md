@@ -20,7 +20,7 @@ Input                        _**Output**_
 * _**Connects bracelet to device**_
 * Gestural Movement
 * **_Controls the object_**
-* Power
+* Power (battery)
 * _**Powers the object**_
 * Led
 * _**Adds a sense of understanding with what the device is doing.**_
