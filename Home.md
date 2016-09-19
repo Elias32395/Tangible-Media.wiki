@@ -25,4 +25,6 @@ Input                        _**Output**_
 * Led
 * _**Adds a sense of understanding with what the device is doing.**_
 * Buttons
-* _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)
+* _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)**_
+* Pressure sensor
+* _**Controls the force of movement of the object through the bracelet**_
