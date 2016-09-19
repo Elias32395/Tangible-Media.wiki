@@ -17,9 +17,9 @@ How- This would work maybe through bluetooth or wifi. so that it can connect to 
 -------------------------------------------------
 Input                        _**Output**_
 * Signal transmission
-* _**Connects bracelet to device**_
-* Gestural Movement
-* **_Controls the object_**
+* _**Connects bracelet to device either through bluetooth or wifi or just radio transmission.**_
+* Gestural Movement Sensor
+* **_Reads movement data to control the object_**
 * Power (battery)
 * _**Powers the object**_
 * Led
@@ -27,4 +27,4 @@ Input                        _**Output**_
 * Buttons
 * _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)**_
 * Pressure sensor
-* _**Controls the force of movement of the object through the bracelet**_
+* _**Controls the force of movement of the object through the data of how much force is used on the hand movements.**_
