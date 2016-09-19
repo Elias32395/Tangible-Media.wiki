@@ -17,7 +17,7 @@ How- This would work maybe through bluetooth or wifi. so that it can connect to 
 -------------------------------------------------
 Input                        _**Output**_
 * Signal transmission
-* _**Connects bracelet to device either through bluetooth or wifi or just radio transmission.**_
+* _**Connects bracelet to device either through bluetooth or wifi or just radio transmission.(xbees)**_
 * Gestural Movement Sensor
 * **_Reads movement data to control the object_**
 * Power (battery)
