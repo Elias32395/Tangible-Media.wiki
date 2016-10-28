@@ -35,6 +35,7 @@ Input                        _**Output**_
 * _**Will spin the platform**_
 ------------------------------------------------------------------------------------------------------------
 #Ideation Progress
+![](<iframe src="https://onedrive.live.com/embed?cid=1C40FEB85E15EF9A&resid=1C40FEB85E15EF9A%213695&authkey=AP4a0ICKLlvnsFc" width="240" height="320" frameborder="0" scrolling="no"></iframe>)
 
 ![](https://qb2rhq.bl3302.livefilestore.com/y3mdBigaoMkMm3OOb49bx6FqkgpM-VEqxNzwfWiIu_i0sRM8UM7IstHepKDg5VLde8rxRkV6ffzfuSDDVPBE9I5puqA_f2j1Ml3nWpIGMiY9bND-YkanFG-bYHCvPdoqVkOmpHaCImSvpT6tioLBKTXmoQ7Ta_QGPQj33AlkigBGBQ?width=3024&height=4032&cropmode=none)
 
