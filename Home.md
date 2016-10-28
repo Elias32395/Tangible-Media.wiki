@@ -12,19 +12,19 @@ when- hopefully in the near future
 
 what- A motion controlling device that can connect to an object that is compatible to it (which would mean objects would have to be created revolving around the wrist device)
 
-How- This would work maybe through bluetooth or wifi. so that it can connect to each other. 
+How- A person would swipe right or left and that will move the platform in either of those directions using arduinos and sensors. 
 
 -------------------------------------------------
 Input                        _**Output**_
-* Signal transmission
+#Signal transmission
 * _**Connects bracelet to device either through bluetooth or wifi or just radio transmission.(xbees)**_
-* Gestural Movement Sensor
+# Gestural Movement Sensor
 * **_Reads movement data to control the object(Grove)_**
-* Power (battery)
+# Power (battery)
 * _**Powers the object**_
-* Led
+# Led
 * _**Adds a sense of understanding with what the device is doing.**_
-* Buttons
+# Buttons
 * _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)**_
-* accelorometer 
+# accelorometer 
 * _**Controls the force of movement of the object through the data of how much force is used on the hand movements.**_
