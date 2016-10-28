@@ -33,3 +33,7 @@ Input                        _**Output**_
 
 #DC motor
 * _**Will spin the platform**_
+------------------------------------------------------------------------------------------------------------
+#Ideation Progress
+
+![](https://qb2rhq.bl3302.livefilestore.com/y3mdBigaoMkMm3OOb49bx6FqkgpM-VEqxNzwfWiIu_i0sRM8UM7IstHepKDg5VLde8rxRkV6ffzfuSDDVPBE9I5puqA_f2j1Ml3nWpIGMiY9bND-YkanFG-bYHCvPdoqVkOmpHaCImSvpT6tioLBKTXmoQ7Ta_QGPQj33AlkigBGBQ?width=3024&height=4032&cropmode=none)
