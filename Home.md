@@ -30,5 +30,6 @@ Input                        _**Output**_
 
 #Buttons
 * _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)**_
+
 #DC motor
 * _**Will spin the platform**_
