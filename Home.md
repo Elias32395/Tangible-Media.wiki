@@ -30,6 +30,5 @@ Input                        _**Output**_
 
 #Buttons
 * _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)**_
-
-#accelorometer 
-* _**Controls the force of movement of the object through the data of how much force is used on the hand movements.**_
+#DC motor
+* _**Will spin the platform**_
