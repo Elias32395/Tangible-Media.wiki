@@ -17,3 +17,14 @@ Ideation Process
 ## Design 2
 ### [[https://github.com/Elias32395/Tangible-Media/blob/master/20161028_141946340_iOS.jpg]]
 ### - In my second design I decided to have ropes spin the wheel by being attached to a servo motor and when the motor would spin it based off of the weight of the ropes being pulled, but that would have been weird and ropes could break and I thought of a better way.
+
+---------------------------------------------------------------------------------------------------------------
+## Design 3
+### [[https://github.com/Elias32395/Tangible-Media/blob/master/20161028_142015587_iOS.jpg]]
+### - This was the dimensions I came up with for what will be the final design on the whole project. Also I decided to change the idea of a wheel into a disk. So I changed what I wanted my idea to be. This is when the project went from "The Force" to "Spin Disk".
+
+---------------------------------------------------------------------------------------------------------------
+
+## Design 4
+### [[https://github.com/Elias32395/Tangible-Media/blob/master/20161028_142029397_iOS.jpg]]
+### - This is the final version(as of now) of what the project will look like and looks like. It is a platform that has a base for the arduino to sit in and an encasing for the motor that I will use. I went from Servo to DC motor so that I could go a full 360. A swipe of the hand and the disk will rotate left and right.
