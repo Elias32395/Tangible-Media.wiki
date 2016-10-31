@@ -21,22 +21,22 @@ How- A person would swipe right or left and that will move the platform in eithe
 
 -------------------------------------------------
 Input                        _**Output**_
-#Signal transmission
+##Signal transmission
 - Connects bracelet to device either through bluetooth or wifi or just radio transmission.(xbees)
 
-#Gestural Movement Sensor
+##Gestural Movement Sensor
 - Reads movement data to control the object(Grove)
 
-#Power (battery)
+##Power (battery)
 - Powers the object
 
-#Led
+##Led
 - Adds a sense of understanding with what the device is doing.
 
-#Buttons
+##Buttons
 - Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)
 
-#DC motor
+##DC motor
 - Will spin the platform
 ------------------------------------------------------------------------------------------------------------
 #Ideation Progress
