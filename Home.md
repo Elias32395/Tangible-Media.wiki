@@ -1,14 +1,19 @@
 Welcome to the Tangible-Media wiki!
 
-Idea- A wrist device that controls the motion of an object
+##Idea
+- A wrist device that controls the motion of an object
 
-Who- This is for people who are interested in motion control sensors/ and or anyone
+##Who
+- This is for people who are interested in motion control sensors/ and or anyone
 
-where- this is for anywhere, but mostly for home practices
+##Where
+- This is for anywhere, but mostly for home practices
 
-why- this can be created just for people to have a new method of controlling devices, moving from pressing buttons into using hand gestures
+##Why
+- This can be created just for people to have a new method of controlling devices, moving from pressing buttons into using hand gestures
 
-when- hopefully in the near future
+##When
+- Hopefully in the near future
 
 what- A motion controlling device that can connect to an object that is compatible to it (which would mean objects would have to be created revolving around the wrist device)
 
@@ -17,22 +22,22 @@ How- A person would swipe right or left and that will move the platform in eithe
 -------------------------------------------------
 Input                        _**Output**_
 #Signal transmission
-* _**Connects bracelet to device either through bluetooth or wifi or just radio transmission.(xbees)**_
+- Connects bracelet to device either through bluetooth or wifi or just radio transmission.(xbees)
 
 #Gestural Movement Sensor
-* **_Reads movement data to control the object(Grove)_**
+- Reads movement data to control the object(Grove)
 
 #Power (battery)
-* _**Powers the object**_
+- Powers the object
 
 #Led
-* _**Adds a sense of understanding with what the device is doing.**_
+- Adds a sense of understanding with what the device is doing.
 
 #Buttons
-* _**Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)**_
+- Controls the devices decision to be on or off. Also will pair device to bracelet (maybe)
 
 #DC motor
-* _**Will spin the platform**_
+- Will spin the platform
 ------------------------------------------------------------------------------------------------------------
 #Ideation Progress
 ![](https://1drv.ms/i/s!AprvFV64_kAcnG_0XtkPl9C96Pcm)
