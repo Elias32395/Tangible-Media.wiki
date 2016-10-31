@@ -20,7 +20,7 @@ what- A motion controlling device that can connect to an object that is compatib
 How- A person would swipe right or left and that will move the platform in either of those directions using arduinos and sensors. 
 
 -------------------------------------------------
-Input                        _**Output**_
+Input/Output
 ##Signal transmission
 - Connects bracelet to device either through bluetooth or wifi or just radio transmission.(xbees)
 
@@ -40,16 +40,4 @@ Input                        _**Output**_
 - Will spin the platform
 ------------------------------------------------------------------------------------------------------------
 #Ideation Progress
-![](https://1drv.ms/i/s!AprvFV64_kAcnG_0XtkPl9C96Pcm)
-#2
-![](https://qb2rhq.bl3302.livefilestore.com/y3mdBigaoMkMm3OOb49bx6FqkgpM-VEqxNzwfWiIu_i0sRM8UM7IstHepKDg5VLde8rxRkV6ffzfuSDDVPBE9I5puqA_f2j1Ml3nWpIGMiY9bND-YkanFG-bYHCvPdoqVkOmpHaCImSvpT6tioLBKTXmoQ7Ta_QGPQj33AlkigBGBQ?width=3024&height=4032&cropmode=none)
-#3
-![](https://ph2rhq.bl3302.livefilestore.com/y3m9S6ONNwK-h7kJgmW-Nv1ysgFFpuG3TuqQhmV27mLSzxjvfW09FGsZGhR8dJyualqBRa9LB-dIDw1jMUWfHiTXxXAeXM89OUAiUTDOBogvOssdyASofZcBwQgwIVhU5Rmo08W1Na8ywJAkPFZfClFk7XTKLZBD5wsA0H4touvFuU?width=3024&height=4032&cropmode=none)
-#4
-![](https://pr2rhq.bl3302.livefilestore.com/y3myXMVbhSoCVpwi5cw8zaT8aYB_aK4dae7f7pYhwut3C4UfNVjeTJjtPmknHXDI2dSM6VNYgSQNII6PgNq6i0w_nF8qWwn-uWtzszreIBULwZKL9HXW-l0fqFZNXikYus4U4nMnGItxZ4VbAV-rg_Pk9aEHXHvnjfgd_WTEfVlhKI?width=3024&height=4032&cropmode=none)
 
-#Final Creation
-![](https://rr0spg.bl3302.livefilestore.com/y3mIWxVX02hWZwKwp-gZnYRZbfE3xNNKEM8jNuvQmuamfPY2LMb-WebM2a0TIj4IKv0EOi91P26K1OQaoQhATj-Yc3_nhj3uob2Hzn9fF4qdQ3mjLREZ_wRmmwDePx2gOvYr-6SN0nJvjesigy6TrMXBMaNFjsfmw0OZvnl9SnDGvU?width=3024&height=4032&cropmode=none)
-
-- in case the pictures arent showing heres the link to them.
-https://1drv.ms/f/s!AprvFV64_kAcnGizL8JiceeSVjLG
