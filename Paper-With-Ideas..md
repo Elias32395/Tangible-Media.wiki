@@ -11,4 +11,9 @@ Ideation Process
 
 ## Design 1
 ### [[https://github.com/Elias32395/Tangible-Media/blob/master/20161028_141953927_iOS.jpg]]
-### - My first design was of a wheel that would have ropes spin the wheel off of a servo motor that'd be in the middle.
+### - My first design was of a wheel that would have little weighted balls spin the wheel off of a servo motor that'd be in the middle. The balls would slide on a rail and the would cause the wheel to move, but that would only allow me to go forwards in backwards.
+
+---------------------------------------------------------------------------------------------------------------
+## Design 2
+### [[https://github.com/Elias32395/Tangible-Media/blob/master/20161028_141946340_iOS.jpg]]
+### - In my second design I decided to have ropes spin the wheel by being attached to a servo motor and when the motor would spin it based off of the weight of the ropes being pulled, but that would have been weird and ropes could break and I thought of a better way.
