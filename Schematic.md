@@ -1,1 +1,1 @@
-[https://github.com/Elias32395/Tangible-Media/blob/master/Screen%20Shot%202016-11-07%20at%205.37.31%20PM.png]
+[[https://github.com/Elias32395/Tangible-Media/blob/master/Screen%20Shot%202016-11-07%20at%205.37.31%20PM.png]]
