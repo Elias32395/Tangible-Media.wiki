@@ -28,3 +28,8 @@ Ideation Process
 ## Design 4
 ### [[https://github.com/Elias32395/Tangible-Media/blob/master/20161028_142029397_iOS.jpg]]
 ### - This is the final version(as of now) of what the project will look like and looks like. It is a platform that has a base for the arduino to sit in and an encasing for the motor that I will use. I went from Servo to DC motor so that I could go a full 360. A swipe of the hand and the disk will rotate left and right.
+
+----------------------------------------------------------------------------------------------------------
+## Design 5
+### [[https://github.com/Elias32395/Tangible-Media/blob/master/IMG_0836.JPG]]
+### - This is the 3D printed model
