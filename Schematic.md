@@ -4,7 +4,7 @@
 #Code Plan
 
 ##void setup() {
- ###  // put your setup code here, to run once:
+###  // put your setup code here, to run once:
 ### //declare ints on both programs
 ### // - led, button, RF transmitters, and DC motor
 
